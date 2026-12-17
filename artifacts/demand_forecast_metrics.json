@@ -1,0 +1,15 @@
+{
+    "model": "RandomForestRegressor",
+    "target": "units_sold",
+    "training_rows": 1380,
+    "testing_rows": 350,
+    "training_last_date": "2026-08-23",
+    "testing_first_date": "2026-08-24",
+    "testing_last_date": "2026-09-27",
+    "mae": 3.9141742918985782,
+    "rmse": 5.0102019468170225,
+    "r2": 0.7096070789329354,
+    "baseline_mae": 5.3,
+    "baseline_rmse": 6.9777196438787525,
+    "note": "Historical sales simulation. Test results are an initial evaluation, not proof of real-world forecasting performance."
+}

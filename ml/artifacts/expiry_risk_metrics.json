@@ -1,0 +1,45 @@
+{
+    "model": "LogisticRegression",
+    "target": "expiry_risk_label",
+    "features": [
+        "days_to_expiry",
+        "quantity_remaining",
+        "avg_daily_sales_7d",
+        "expected_demand_before_expiry",
+        "unit_price",
+        "unit_cost",
+        "discount_pct"
+    ],
+    "records_used": 2000,
+    "training_records": 1600,
+    "test_records": 400,
+    "accuracy": 0.855,
+    "roc_auc": 0.9431057563587684,
+    "classification_report": {
+        "0": {
+            "precision": 0.7903225806451613,
+            "recall": 0.8855421686746988,
+            "f1-score": 0.8352272727272727,
+            "support": 166.0
+        },
+        "1": {
+            "precision": 0.9112149532710281,
+            "recall": 0.8333333333333334,
+            "f1-score": 0.8705357142857143,
+            "support": 234.0
+        },
+        "accuracy": 0.855,
+        "macro avg": {
+            "precision": 0.8507687669580947,
+            "recall": 0.8594377510040161,
+            "f1-score": 0.8528814935064934,
+            "support": 400.0
+        },
+        "weighted avg": {
+            "precision": 0.8610446186312933,
+            "recall": 0.855,
+            "f1-score": 0.8558827110389611,
+            "support": 400.0
+        }
+    }
+}
